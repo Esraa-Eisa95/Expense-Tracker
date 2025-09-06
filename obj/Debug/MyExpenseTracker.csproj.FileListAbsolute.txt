@@ -1,0 +1,11 @@
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\bin\Debug\MyExpenseTracker.exe.config
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\bin\Debug\MyExpenseTracker.exe
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\bin\Debug\MyExpenseTracker.pdb
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\obj\Debug\MyExpenseTracker.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\obj\Debug\MyExpenseTracker.Form1.resources
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\obj\Debug\MyExpenseTracker.Properties.Resources.resources
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\obj\Debug\MyExpenseTracker.csproj.GenerateResource.cache
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\obj\Debug\MyExpenseTracker.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\obj\Debug\MyExpenseTracker.exe
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\obj\Debug\MyExpenseTracker.pdb
+C:\Users\LENOVO\Desktop\WinForm\MyExpenseTracker\obj\Debug\MyExpenseTracker.exe.config
